@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Website Resmi Program Studi Pendidikan Teknik Informatika dan Komputer (PTIK), Fakultas Keguruan dan Ilmu Pendidikan, Universitas Sebelas Maret." />
+  <title>PTIK FKIP UNS — Pendidikan Teknik Informatika dan Komputer</title>
+
+  <!-- Google Fonts: Roboto Condensed & Roboto (mengadopsi tipografi ptik.fkip.uns.ac.id) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ================= HEADER / OVERLAY NAVBAR ================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#beranda" class="brand-logo" aria-label="Beranda PTIK FKIP UNS">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="44" height="44" fill="none">
+            <rect width="48" height="48" rx="8" fill="#0095eb" />
+            <path d="M24 7L39 14.5V25.5C39 33.8 32.5 39.8 24 42C15.5 39.8 9 33.8 9 25.5V14.5L24 7Z" fill="#131d3b" />
+            <path d="M17 19H31M17 24.5H27M17 30H23" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" />
+            <circle cx="31" cy="29.5" r="3.2" fill="#ff4f01" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-acronym">PTIK <span class="brand-accent">UNS</span></span>
+          <span class="brand-sub">FKIP Universitas Sebelas Maret</span>
+        </span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi" aria-expanded="false" aria-controls="primaryNav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Navigasi Utama">
+        <ul class="nav-list">
+          <li><a href="#beranda" class="nav-link active">Beranda</a></li>
+          <li class="has-dropdown">
+            <a href="#profil" class="nav-link">Profil <span class="caret" aria-hidden="true">▾</span></a>
+            <ul class="dropdown-menu">
+              <li><a href="#unggulan">Akreditasi &amp; Fasilitas</a></li>
+              <li><a href="#profil">Sambutan Kaprodi</a></li>
+              <li><a href="#video-profil">Video Profil Prodi</a></li>
+              <li><a href="#unggulan" data-modal-trigger="jalur">Jalur Penerimaan</a></li>
+            </ul>
+          </li>
+          <li><a href="#jurnal" class="nav-link">Jurnal</a></li>
+          <li><a href="#berita" class="nav-link">Berita</a></li>
+          <li><a href="#galeri" class="nav-link">Galeri</a></li>
+          <li><a href="#mitra" class="nav-link">Mitra</a></li>
+          <li><a href="#kontak" class="nav-link">Kontak</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO BANNER ================= -->
+    <section class="hero" id="beranda" aria-label="Hero Program Studi PTIK UNS">
+      <div class="hero-bg" style="background-image: url('assets/images/hero-campus.jpg');" aria-hidden="true"></div>
+      <div class="hero-mesh" aria-hidden="true"></div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <p class="hero-kicker">FKIP &bull; UNIVERSITAS SEBELAS MARET</p>
+        <h1 class="hero-title">Pendidikan Teknik Informatika dan Komputer</h1>
+        <p class="hero-subtitle">
+          Menyelenggarakan pendidikan, penelitian, dan pengabdian di bidang pendidikan kejuruan teknologi informasi dan komputer yang unggul, adaptif, serta berdaya saing internasional.
+        </p>
+        <div class="hero-actions">
+          <a href="#profil" class="btn-hero-pill">Profil Program Studi</a>
+          <a href="#video-profil" class="btn-hero-ghost">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+              <path d="M8 5v14l11-7z" />
+            </svg>
+            Tonton Video Profil
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-divider" aria-hidden="true"></div>
+    </section>
+
+    <!-- ================= 3 OVERLAPPING HIGHLIGHT CARDS ================= -->
+    <section class="highlights-section" id="unggulan" aria-label="Informasi Unggulan Prodi">
+      <div class="container">
+        <div class="highlights-grid">
+          <!-- Card 1: Akreditasi -->
+          <article class="highlight-card">
+            <div class="highlight-icon" aria-hidden="true">
+              <svg viewBox="0 0 64 64" width="56" height="56" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="10" y="10" width="44" height="34" rx="4" />
+                <path d="M18 20h28M18 28h18" />
+                <circle cx="44" cy="36" r="8" fill="#ffffff" />
+                <path d="M40 43l-2 11 6-3 6 3-2-11" />
+                <path d="M41.5 36l2 2 3.5-4" />
+              </svg>
+            </div>
+            <h2>Akreditasi</h2>
+            <p>
+              Program Studi PTIK FKIP UNS terakreditasi oleh BAN-PT serta telah meraih pengakuan mutu internasional sebagai bukti komitmen penjaminan kualitas pendidikan tinggi.
+            </p>
+            <button type="button" class="btn-3d" data-modal-trigger="akreditasi">Selengkapnya</button>
+          </article>
+
+          <!-- Card 2: Fasilitas -->
+          <article class="highlight-card">
+            <div class="highlight-icon" aria-hidden="true">
+              <svg viewBox="0 0 64 64" width="56" height="56" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M8 26L32 12l24 14" />
+                <path d="M14 26v24h36V26" />
+                <path d="M26 50V36h12v14" />
+                <path d="M20 32h4M40 32h4M6 50h52" />
+              </svg>
+            </div>
+            <h2>Fasilitas</h2>
+            <p>
+              PTIK menempati gedung representatif dan strategis di Kampus V JPTK FKIP UNS Pabelan, Surakarta, dilengkapi ruang kuliah modern, laboratorium komputer, dan studio multimedia.
+            </p>
+            <button type="button" class="btn-3d" data-modal-trigger="fasilitas">Selengkapnya</button>
+          </article>
+
+          <!-- Card 3: Jalur Penerimaan -->
+          <article class="highlight-card">
+            <div class="highlight-icon" aria-hidden="true">
+              <svg viewBox="0 0 64 64" width="56" height="56" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M8 24l24-11 24 11-24 11-24-11z" />
+                <path d="M18 29v13c0 4 6.5 7 14 7s14-3 14-7V29" />
+                <path d="M56 24v16" />
+                <circle cx="56" cy="42" r="2.5" fill="currentColor" />
+              </svg>
+            </div>
+            <h2>Jalur Penerimaan</h2>
+            <p>
+              Tersedia berbagai jalur seleksi masuk perguruan tinggi negeri bagi calon mahasiswa baru, mencakup SNBP, SNBT, dan Seleksi Mandiri UNS.
+            </p>
+            <button type="button" class="btn-3d" data-modal-trigger="jalur">Selengkapnya</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= HEAD OF STUDY PROGRAM WELCOME & VIDEOS ================= -->
+    <section class="welcome-section" id="profil">
+      <div class="container">
+        <div class="section-header center">
+          <p class="eyebrow">SAMBUTAN KETUA PROGRAM STUDI</p>
+          <h2 class="section-title">Cucuk Wawan Budiyanto, S.T., Ph.D.</h2>
+          <span class="title-underline" aria-hidden="true"></span>
+        </div>
+
+        <div class="welcome-body">
+          <p class="greeting">Assalamualaikum warahmatullahi wabarakatuh,</p>
+          <p>
+            Selamat datang di laman resmi Program Studi Pendidikan Teknik Informatika dan Komputer (PTIK), Fakultas Keguruan dan Ilmu Pendidikan, Universitas Sebelas Maret. Didirikan pada tahun 2012, PTIK UNS berkomitmen melahirkan calon pendidik kejuruan dan profesional teknologi informasi yang kompeten, kreatif, dan adaptif terhadap perkembangan industri digital.
+          </p>
+          <p>
+            Kurikulum kami dikembangkan secara kolaboratif bersama praktisi industri, sekolah menengah kejuruan mitra, serta akademisi untuk memastikan relevansi pembelajaran di bidang Rekayasa Perangkat Lunak, Jaringan Komputer, Sistem Cerdas, dan Multimedia Pembelajaran. Kami mendorong setiap mahasiswa untuk aktif berinovasi dan berprestasi di tingkat lokal, nasional, maupun internasional.
+          </p>
+          <p class="greeting">Wassalamualaikum warahmatullahi wabarakatuh.</p>
+        </div>
+
+        <div class="video-grid" id="video-profil">
+          <!-- Video 1 -->
+          <div class="video-card" data-youtube-id="58H4yNBWXgk" data-video-title="Video Profil PTIK UNS">
+            <div class="video-thumb" style="background-image: url('assets/images/hero-campus.jpg');">
+              <div class="video-thumb-overlay">
+                <button type="button" class="play-btn" aria-label="Putar Video Profil PTIK UNS">
+                  <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M8 5v14l11-7z" /></svg>
+                </button>
+                <span class="video-label">Video Profil PTIK UNS</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Video 2 -->
+          <div class="video-card" data-youtube-id="7Nxo739-H0M" data-video-title="International Students PTIK UNS">
+            <div class="video-thumb" style="background-image: url('assets/images/news-seminar.jpg');">
+              <div class="video-thumb-overlay">
+                <button type="button" class="play-btn" aria-label="Putar Video International Students PTIK UNS">
+                  <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M8 5v14l11-7z" /></svg>
+                </button>
+                <span class="video-label">International Students PTIK UNS</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= OUR JOURNALS (TWO-BAND DEEP BLUE) ================= -->
+    <section class="journals-section" id="jurnal" aria-label="Jurnal Ilmiah PTIK UNS">
+      <div class="journals-header-band">
+        <div class="container">
+          <div class="section-header center light">
+            <h2 class="section-title">Jurnal Ilmiah Kami</h2>
+            <span class="title-underline light" aria-hidden="true"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="journals-body-band">
+        <div class="container">
+          <div class="journals-grid">
+            <!-- Journal 1: IJIE -->
+            <article class="journal-item">
+              <a href="https://jurnal.uns.ac.id/ijie" target="_blank" rel="noopener noreferrer" class="journal-cover" aria-label="Kunjungi jurnal IJIE">
+                <svg viewBox="0 0 120 160" width="110" height="148" role="img" aria-label="Sampul IJIE">
+                  <rect width="120" height="160" rx="6" fill="#0d2542" />
+                  <rect x="0" y="0" width="120" height="36" rx="6" fill="#0095eb" />
+                  <rect x="0" y="28" width="120" height="8" fill="#0095eb" />
+                  <text x="60" y="24" text-anchor="middle" fill="#ffffff" font-family="Roboto Condensed, sans-serif" font-weight="700" font-size="18">IJIE</text>
+                  <circle cx="60" cy="82" r="24" fill="none" stroke="#0095eb" stroke-width="2" />
+                  <path d="M48 82h24M60 70v24" stroke="#ffffff" stroke-width="2" opacity="0.8" />
+                  <text x="60" y="130" text-anchor="middle" fill="#d9ecfa" font-family="Roboto, sans-serif" font-size="8.5">Indonesian Journal of</text>
+                  <text x="60" y="142" text-anchor="middle" fill="#d9ecfa" font-family="Roboto, sans-serif" font-size="8.5">Informatics Education</text>
+                </svg>
+              </a>
+              <div class="journal-info">
+                <h3>
+                  <a href="https://jurnal.uns.ac.id/ijie" target="_blank" rel="noopener noreferrer">
+                    IJIE (Indonesian Journal of Informatics Education)
+                  </a>
+                </h3>
+                <p>
+                  Jurnal internasional berkala (terbit Juni &amp; Desember) yang mempublikasikan artikel penelitian orisinal di bidang pendidikan informatika dan komputer. E-ISSN: 2549-0389.
+                </p>
+                <a href="https://jurnal.uns.ac.id/ijie" target="_blank" rel="noopener noreferrer" class="journal-link">
+                  Kunjungi Laman Jurnal &rarr;
+                </a>
+              </div>
+            </article>
+
+            <!-- Journal 2: JOIVE -->
+            <article class="journal-item">
+              <a href="https://jurnal.uns.ac.id/joive" target="_blank" rel="noopener noreferrer" class="journal-cover" aria-label="Kunjungi jurnal JOIVE">
+                <svg viewBox="0 0 120 160" width="110" height="148" role="img" aria-label="Sampul JOIVE">
+                  <rect width="120" height="160" rx="6" fill="#102b46" />
+                  <rect x="0" y="0" width="120" height="36" rx="6" fill="#ff4f01" />
+                  <rect x="0" y="28" width="120" height="8" fill="#ff4f01" />
+                  <text x="60" y="24" text-anchor="middle" fill="#ffffff" font-family="Roboto Condensed, sans-serif" font-weight="700" font-size="18">JOIVE</text>
+                  <rect x="38" y="60" width="44" height="44" rx="6" fill="none" stroke="#ff8a50" stroke-width="2" />
+                  <path d="M48 76l8 8 16-16" stroke="#ffffff" stroke-width="2.5" fill="none" stroke-linecap="round" />
+                  <text x="60" y="130" text-anchor="middle" fill="#d9ecfa" font-family="Roboto, sans-serif" font-size="8.5">Journal of Informatics &amp;</text>
+                  <text x="60" y="142" text-anchor="middle" fill="#d9ecfa" font-family="Roboto, sans-serif" font-size="8.5">Vocational Education</text>
+                </svg>
+              </a>
+              <div class="journal-info">
+                <h3>
+                  <a href="https://jurnal.uns.ac.id/joive" target="_blank" rel="noopener noreferrer">
+                    JOIVE (Journal of Informatics and Vocational Education)
+                  </a>
+                </h3>
+                <p>
+                  Jurnal ilmiah peer-reviewed yang berfokus pada pengembangan ilmu informatika, rekayasa komputer terapan, serta inovasi pendidikan vokasi dan kejuruan.
+                </p>
+                <a href="https://jurnal.uns.ac.id/joive" target="_blank" rel="noopener noreferrer" class="journal-link">
+                  Kunjungi Laman Jurnal &rarr;
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= LATEST NEWS & BLOGS + INSTAGRAM ================= -->
+    <section class="news-section" id="berita">
+      <div class="container">
+        <!-- 10:2 Split Header -->
+        <div class="news-header-row">
+          <div class="news-header-left">
+            <p class="eyebrow orange">ARTIKEL &amp; BERITA</p>
+            <h2 class="section-title">Berita dan Blog Terbaru</h2>
+            <p class="section-subtitle">
+              Rangkuman komprehensif berita, prestasi, dan kegiatan terbaru PTIK yang ditulis oleh mahasiswa dan dosen kami.
+            </p>
+          </div>
+          <div class="news-header-right">
+            <div class="carousel-arrows" aria-label="Navigasi berita">
+              <button type="button" class="arrow-btn" id="newsPrev" aria-label="Berita sebelumnya">&#8249;</button>
+              <button type="button" class="arrow-btn" id="newsNext" aria-label="Berita berikutnya">&#8250;</button>
+            </div>
+            <button type="button" class="btn-3d btn-square" id="toggleAllNews">Lihat Semua</button>
+          </div>
+        </div>
+
+        <!-- 4-Column Carousel -->
+        <div class="news-carousel-viewport" id="newsViewport">
+          <div class="news-track" id="newsTrack">
+            <article class="news-card" data-article-id="0">
+              <div class="news-thumb">
+                <img src="assets/images/news-seminar.jpg" alt="Pembekalan PLP Mahasiswa PTIK FKIP UNS" loading="lazy" />
+                <span class="news-date">28 Agu 2026</span>
+              </div>
+              <div class="news-body">
+                <h3>Pembekalan PLP Program Studi PTIK FKIP UNS Tahun 2026</h3>
+                <p>Kegiatan pembekalan Pengenalan Lapangan Persekolahan (PLP) bagi mahasiswa semester akhir sebelum diterjunkan ke SMK mitra di Surakarta.</p>
+                <button type="button" class="news-read-link">Baca selengkapnya &rarr;</button>
+              </div>
+            </article>
+
+            <article class="news-card" data-article-id="1">
+              <div class="news-thumb">
+                <img src="assets/images/news-lab.jpg" alt="Pelatihan Media Pembelajaran Interaktif AI" loading="lazy" />
+                <span class="news-date">30 Jul 2026</span>
+              </div>
+              <div class="news-body">
+                <h3>Dosen PTIK FKIP UNS Gelar Pelatihan Media Pembelajaran Interaktif Berbasis AI</h3>
+                <p>Tim pengabdian masyarakat PTIK melatih guru SMP dan SMK di Surakarta merancang media ajar interaktif modern menggunakan teknologi AI generatif.</p>
+                <button type="button" class="news-read-link">Baca selengkapnya &rarr;</button>
+              </div>
+            </article>
+
+            <article class="news-card" data-article-id="2">
+              <div class="news-thumb">
+                <img src="assets/images/news-iot.jpg" alt="Implementasi Sistem IoT Grup Riset PTIK" loading="lazy" />
+                <span class="news-date">26 Jun 2026</span>
+              </div>
+              <div class="news-body">
+                <h3>Implementasi Sistem Monitoring Berbasis IoT oleh Grup Riset PTIK UNS</h3>
+                <p>Inovasi sensor mikrokontroler dan dashboard cloud diterapkan untuk membantu optimalisasi pengelolaan limbah organik mitra industri di Sragen.</p>
+                <button type="button" class="news-read-link">Baca selengkapnya &rarr;</button>
+              </div>
+            </article>
+
+            <article class="news-card" data-article-id="3">
+              <div class="news-thumb">
+                <img src="assets/images/hero-campus.jpg" alt="Penjajakan Kerja Sama Tridharma Perguruan Tinggi" loading="lazy" />
+                <span class="news-date">24 Jun 2026</span>
+              </div>
+              <div class="news-body">
+                <h3>PTIK UNS Jajaki Kolaborasi Tridharma dengan Perguruan Tinggi di Surakarta</h3>
+                <p>Penguatan jejaring akademik melalui pertukaran dosen, riset bersama, serta kolaborasi program Merdeka Belajar Kampus Merdeka (MBKM).</p>
+                <button type="button" class="news-read-link">Baca selengkapnya &rarr;</button>
+              </div>
+            </article>
+
+            <article class="news-card" data-article-id="4">
+              <div class="news-thumb">
+                <img src="assets/images/news-seminar.jpg" alt="Kuliah Tamu Internasional Integrasi STEM" loading="lazy" />
+                <span class="news-date">09 Apr 2026</span>
+              </div>
+              <div class="news-body">
+                <h3>Kuliah Tamu Internasional Program EQUITY: Integrasi STEM dalam Pendidikan</h3>
+                <p>PTIK FKIP UNS mengundang pakar pendidikan teknik internasional untuk membahas strategi integrasi STEM dan komputasi pada kurikulum vokasi.</p>
+                <button type="button" class="news-read-link">Baca selengkapnya &rarr;</button>
+              </div>
+            </article>
+
+            <article class="news-card" data-article-id="5">
+              <div class="news-thumb">
+                <img src="assets/images/news-lab.jpg" alt="Pelatihan Analisis Data Python Guru Informatika" loading="lazy" />
+                <span class="news-date">18 Jul 2025</span>
+              </div>
+              <div class="news-body">
+                <h3>Guru Informatika Surakarta Antusias Ikuti Pelatihan Analisis Data Python</h3>
+                <p>Workshop intensif pemanfaatan Python dan Google Colab untuk mendukung pembelajaran analisis data di jenjang sekolah menengah.</p>
+                <button type="button" class="news-read-link">Baca selengkapnya &rarr;</button>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="carousel-dots" id="newsDots" role="tablist" aria-label="Halaman berita"></div>
+
+        <!-- Instagram Showcase Box (Part C) -->
+        <div class="instagram-box" id="galeri">
+          <div class="instagram-header">
+            <div class="ig-profile">
+              <span class="ig-avatar" aria-hidden="true">PTIK</span>
+              <div>
+                <h3>@ptik_uns</h3>
+                <p>Dokumentasi kegiatan mahasiswa, riset, dan kehidupan kampus PTIK FKIP UNS</p>
+              </div>
+            </div>
+            <a href="https://www.instagram.com/ptik_uns/" target="_blank" rel="noopener noreferrer" class="btn-instagram">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+              </svg>
+              Ikuti di Instagram
+            </a>
+          </div>
+
+          <div class="instagram-grid">
+            <a href="https://www.instagram.com/ptik_uns/" target="_blank" rel="noopener noreferrer" class="ig-tile">
+              <img src="assets/images/news-lab.jpg" alt="Praktikum Laboratorium Komputer PTIK" loading="lazy" />
+              <span class="ig-caption">Praktikum Pemrograman &amp; Jaringan</span>
+            </a>
+            <a href="https://www.instagram.com/ptik_uns/" target="_blank" rel="noopener noreferrer" class="ig-tile">
+              <img src="assets/images/news-seminar.jpg" alt="Kuliah Tamu Internasional" loading="lazy" />
+              <span class="ig-caption">International Guest Lecture</span>
+            </a>
+            <a href="https://www.instagram.com/ptik_uns/" target="_blank" rel="noopener noreferrer" class="ig-tile">
+              <img src="assets/images/news-iot.jpg" alt="Proyek Riset IoT Mahasiswa" loading="lazy" />
+              <span class="ig-caption">Prototipe IoT &amp; Sistem Cerdas</span>
+            </a>
+            <a href="https://www.instagram.com/ptik_uns/" target="_blank" rel="noopener noreferrer" class="ig-tile">
+              <img src="assets/images/hero-campus.jpg" alt="Kampus V JPTK FKIP UNS Pabelan" loading="lazy" />
+              <span class="ig-caption">Kampus V JPTK FKIP UNS Pabelan</span>
+            </a>
+            <a href="https://www.instagram.com/ptik_uns/" target="_blank" rel="noopener noreferrer" class="ig-tile">
+              <img src="assets/images/news-lab.jpg" alt="Sertifikasi Kompetensi Mahasiswa" loading="lazy" />
+              <span class="ig-caption">Uji Sertifikasi Kompetensi IT</span>
+            </a>
+            <a href="https://www.instagram.com/ptik_uns/" target="_blank" rel="noopener noreferrer" class="ig-tile">
+              <img src="assets/images/news-iot.jpg" alt="Pameran Karya Mahasiswa Mikroptik" loading="lazy" />
+              <span class="ig-caption">Pameran Karya HMP Mikroptik</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= OUR SCHOOL PARTNERS ================= -->
+    <section class="partners-section" id="mitra" aria-label="Mitra Sekolah Kami">
+      <div class="container">
+        <div class="section-header right">
+          <h2 class="section-title">Mitra Sekolah Kami</h2>
+          <span class="title-underline right" aria-hidden="true"></span>
+        </div>
+
+        <div class="partners-grid">
+          <div class="partner-card">
+            <span class="partner-crest" aria-hidden="true">SMKN 1</span>
+            <p class="partner-name">SMK Negeri 1 Sukoharjo</p>
+          </div>
+          <div class="partner-card">
+            <span class="partner-crest" aria-hidden="true">SMKN 2</span>
+            <p class="partner-name">SMK Negeri 2 Surakarta</p>
+          </div>
+          <div class="partner-card">
+            <span class="partner-crest" aria-hidden="true">SMKN 3</span>
+            <p class="partner-name">SMK Negeri 3 Surakarta</p>
+          </div>
+          <div class="partner-card">
+            <span class="partner-crest" aria-hidden="true">SMKN 5</span>
+            <p class="partner-name">SMK Negeri 5 Surakarta</p>
+          </div>
+          <div class="partner-card">
+            <span class="partner-crest" aria-hidden="true">SMKN 6</span>
+            <p class="partner-name">SMK Negeri 6 Surakarta</p>
+          </div>
+          <div class="partner-card">
+            <span class="partner-crest" aria-hidden="true">SMKN 2</span>
+            <p class="partner-name">SMK Negeri 2 Karanganyar</p>
+          </div>
+          <div class="partner-card">
+            <span class="partner-crest" aria-hidden="true">SMKN 1</span>
+            <p class="partner-name">SMK Negeri 1 Sawit Boyolali</p>
+          </div>
+          <div class="partner-card">
+            <span class="partner-crest" aria-hidden="true">SMKN 1</span>
+            <p class="partner-name">SMK Negeri 1 Banyudono</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer" id="kontak">
+    <div class="container footer-grid">
+      <!-- Column 1: Branding & Contact (6 cols) -->
+      <div class="footer-col footer-brand">
+        <div class="footer-logo">
+          <svg viewBox="0 0 48 48" width="44" height="44" fill="none" aria-hidden="true">
+            <circle cx="24" cy="24" r="22" stroke="#0095eb" stroke-width="2.5" />
+            <path d="M24 9L36 15.5V25C36 32 30.8 37.2 24 39.2C17.2 37.2 12 32 12 25V15.5L24 9Z" fill="#0095eb" opacity="0.22" />
+            <text x="24" y="28" text-anchor="middle" fill="#ffffff" font-family="Roboto Condensed, sans-serif" font-weight="700" font-size="13">UNS</text>
+          </svg>
+          <div>
+            <h3>Pendidikan Teknik Informatika dan Komputer</h3>
+            <span>Fakultas Keguruan dan Ilmu Pendidikan &bull; UNS</span>
+          </div>
+        </div>
+
+        <address class="footer-address">
+          Kampus V JPTK FKIP UNS Pabelan<br />
+          Jl. Jend. Ahmad Yani 200A, Pabelan, Kartasura, Sukoharjo 57100<br />
+          <strong>Telepon / Fax:</strong> (0271) 648939<br />
+          <strong>Email:</strong> <a href="mailto:ptik@fkip.uns.ac.id">ptik@fkip.uns.ac.id</a><br />
+          <strong>Website:</strong> <a href="https://ptik.fkip.uns.ac.id" target="_blank" rel="noopener noreferrer">https://ptik.fkip.uns.ac.id</a>
+        </address>
+
+        <div class="social-links" aria-label="Media Sosial PTIK UNS">
+          <a href="https://www.instagram.com/ptik_uns/" target="_blank" rel="noopener noreferrer" aria-label="Instagram PTIK UNS">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" /></svg>
+          </a>
+          <a href="https://twitter.com/PTIK_uns" target="_blank" rel="noopener noreferrer" aria-label="X Twitter PTIK UNS">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" /></svg>
+          </a>
+          <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube PTIK UNS">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z" /></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Column 2: Tautan Akademik -->
+      <div class="footer-col">
+        <h4>Tautan Akademik</h4>
+        <ul class="footer-links">
+          <li><a href="https://mawa.uns.ac.id/" target="_blank" rel="noopener noreferrer">Mawa UNS</a></li>
+          <li><a href="https://sipsmart.uns.ac.id/" target="_blank" rel="noopener noreferrer">Sipsmart</a></li>
+          <li><a href="https://akademik.uns.ac.id/" target="_blank" rel="noopener noreferrer">Akademik UNS</a></li>
+          <li><a href="https://ppg.kemdikbud.go.id/" target="_blank" rel="noopener noreferrer">PPG Kemendikbud</a></li>
+          <li><a href="https://www.kemdikbud.go.id/" target="_blank" rel="noopener noreferrer">Kemendikbudristek</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Tautan Pendidikan -->
+      <div class="footer-col">
+        <h4>Tautan Pendidikan</h4>
+        <ul class="footer-links">
+          <li><a href="https://spada.uns.ac.id/" target="_blank" rel="noopener noreferrer">Spada UNS</a></li>
+          <li><a href="https://siakad.uns.ac.id/" target="_blank" rel="noopener noreferrer">Siakad UNS</a></li>
+          <li><a href="https://ocw.uns.ac.id/" target="_blank" rel="noopener noreferrer">OCW UNS</a></li>
+          <li><a href="https://library.uns.ac.id/" target="_blank" rel="noopener noreferrer">Perpustakaan UNS</a></li>
+          <li><a href="#profil">Sipta &amp; PI PTIK</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 4: Statistik Pengunjung -->
+      <div class="footer-col">
+        <h4>Statistik Pengunjung</h4>
+        <div class="visitor-widget">
+          <div class="visitor-total">
+            <span class="visitor-label">Total Kunjungan</span>
+            <strong class="visitor-count">99,271</strong>
+          </div>
+          <ul class="visitor-regions">
+            <li><span>ID</span><strong>Indonesia</strong><span>91.4%</span></li>
+            <li><span>US</span><strong>United States</strong><span>3.1%</span></li>
+            <li><span>MY</span><strong>Malaysia</strong><span>2.4%</span></li>
+            <li><span>SG</span><strong>Singapura</strong><span>1.8%</span></li>
+            <li><span>JP</span><strong>Jepang</strong><span>1.3%</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026 Pendidikan Teknik Informatika dan Komputer &mdash; Universitas Sebelas Maret.</p>
+        <p class="footer-note">Diadaptasi dari rancangan homepage <span>ptik.fkip.uns.ac.id</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= FLOATING BACK TO TOP ================= -->
+  <button type="button" class="to-top" id="toTopBtn" aria-label="Kembali ke atas">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M18 15l-6-6-6 6" />
+    </svg>
+  </button>
+
+  <!-- ================= DETAIL MODAL (INFO CARDS & BERITA) ================= -->
+  <div class="modal-backdrop" id="infoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Tutup jendela">&times;</button>
+      <p class="modal-eyebrow" id="modalEyebrow"></p>
+      <h3 class="modal-title" id="modalTitle"></h3>
+      <div class="modal-content" id="modalContent"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
